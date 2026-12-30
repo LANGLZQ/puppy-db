@@ -1,0 +1,10 @@
+[project]
+name = "puppy-db"
+version = "1.1.0"
+description = "小狗数据库：表格/11种字段/筛选搜索分组汇总/视图/CSV+JSON/备份撤销/安全公式（无广告）"
+requires-python = ">=3.9"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
